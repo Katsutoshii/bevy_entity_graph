@@ -1,4 +1,5 @@
 //! Example to demonstrate creating a graph of entities and visualizing out their connections.
+//! `cargo run --example basic`
 use bevy::{
     DefaultPlugins,
     app::{App, Startup, Update},
