@@ -15,8 +15,9 @@ use bevy::{
         system::{Commands, Query, ResMut},
     },
     gizmos::gizmos::Gizmos,
-    math::{Isometry2d, Vec3Swizzles, primitives::Circle},
+    math::{Isometry2d, Vec3Swizzles},
     mesh::{Mesh, Mesh2d},
+    shape::Circle,
     sprite_render::{ColorMaterial, MeshMaterial2d},
     transform::components::{GlobalTransform, Transform},
 };

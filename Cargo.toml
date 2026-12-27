@@ -1,26 +1,25 @@
 [package]
 name = "bevy_entity_graph"
-version = "0.19.0"
+version = "0.20.0"
 edition = "2024"
 authors = ["Josiah Putman <joshikatsu@gmail.com>"]
 description = "Create graphs of entities in the Bevy game engine."
 documentation = "https://docs.rs/bevy_entity_graph/latest/bevy_entity_graph"
 license = "MIT OR Apache-2.0"
-homepage = "https://github.com/Katsutoshii/bevy_entity_graph"
 repository = "https://github.com/Katsutoshii/bevy_entity_graph"
 keywords = ["bevy"]
 readme = "README.md"
 exclude = ["assets/*"]
 
 [dependencies]
-bevy = { version = "0.19", default-features = false, features = [
+bevy = { version = "0.20", default-features = false, features = [
     "std",
     "bevy_log",
 ] }
 smallvec = { version = "1", default-features = false }
 
 [dev-dependencies]
-bevy = { version = "0.19", features = ["file_watcher", "dynamic_linking"] }
+bevy = { version = "0.20", features = ["file_watcher", "dynamic_linking"] }
 
 [[example]]
 name = "basic"
